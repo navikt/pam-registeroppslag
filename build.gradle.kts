@@ -1,7 +1,7 @@
 import com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("com.gradleup.shadow") version "9.6.1"
     id("com.github.davidmc24.gradle.plugin.avro") version "1.9.1"
     application
@@ -63,7 +63,7 @@ dependencies {
 
     testImplementation(kotlin("test"))
     testImplementation("org.assertj:assertj-core:3.27.7")
-    testImplementation("io.mockk:mockk:1.14.12")
+    testImplementation("io.mockk:mockk:1.14.13")
     testImplementation("no.nav.security:mock-oauth2-server:7.0.2")
 
     testImplementation("org.testcontainers:testcontainers:$testContainersVersion")
