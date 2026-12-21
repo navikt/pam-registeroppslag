@@ -27,7 +27,7 @@ tasks.withType<ShadowJar> {
     mergeServiceFiles()
 }
 
-val jacksonVersion = "2.23.0"
+val jacksonVersion = "2.23.1"
 val javalinVersion = "7.3.0"
 val micrometerVersion = "1.18.0"
 val tokenSupportVersion = "5.0.30"
@@ -64,7 +64,7 @@ dependencies {
     testImplementation(kotlin("test"))
     testImplementation("org.assertj:assertj-core:3.27.7")
     testImplementation("io.mockk:mockk:1.14.13")
-    testImplementation("no.nav.security:mock-oauth2-server:7.0.2")
+    testImplementation("no.nav.security:mock-oauth2-server:8.0.1")
 
     testImplementation("org.testcontainers:testcontainers:$testContainersVersion")
 }
